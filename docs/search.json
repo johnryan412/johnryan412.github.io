@@ -121,9 +121,9 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "John P. Ryan, Ph.D.",
+    "title": "About",
     "section": "",
-    "text": "I am a statistician in the Department of Cardiothoracic Surgery at the University of Pittsburgh Medical Center (UPMC), where I lead the design, analysis, and interpretation of clinical research studies in thoracic surgery and lung transplantation.\nMy work focuses on understanding factors associated with patient outcomes following surgical interventions, particularly lung cancer resection, esophagectomy, and lung transplantation. My methodological interests include survival analysis, causal inference, longitudinal modeling, and clinical trial design.\nI originally trained as a psychologist, completing my Ph.D. at Georgia State University and a postdoctoral fellowship in cardiovascular behavioral medicine at the University of Pittsburgh. As an Assistant Professor of Psychiatry, I studied the relationship between metabolic dysfunction and brain network connectivity, with implications for dementia risk. In 2018, I transitioned to applied biostatistics in cardiothoracic surgery and subsequently earned an M.S. in Statistical Data Science from Texas A&M University. I am currently completing the American Statistical Association’s Clinical Trials Certificate Program."
+    "text": "I am the Statistical Project Manager for the Department of Cardiothoracic Surgery at the University of Pittsburgh Medical Center, where I lead the design, analysis, and interpretation of clinical research studies.\nI earned my doctorate from Georgia State University and subsequently completed the Cardiovascular Behavioral Medicine Training Program at the University of Pittsburgh. I later served as an Assistant Professor of Psychiatry, where my research focused on the relationship between pre-diabetic conditions and alterations in brain network connectivity, with implications for future dementia risk.\nIn 2018, I transitioned to Cardiothoracic Surgery to focus on applied biostatistics in surgical and transplant outcomes research. I provide statistical leadership and support to the Thoracic and Foregut Surgery division and the Lung Transplant program. My work involves developing analytic strategies for complex clinical datasets, including survival analysis, causal inference methods, and longitudinal modeling, to evaluate how demographic, physiologic, and procedural factors influence patient outcomes across a range of interventions, including cancer resection, esophagectomy, and lung transplantation.\nDuring this time, I completed a Master of Science in Statistics from Texas A&M University to further strengthen my methodological expertise."
   },
   {
     "objectID": "publications.html",
@@ -143,6 +143,195 @@
     "objectID": "publications.html#conference-abstracts",
     "href": "publications.html#conference-abstracts",
     "title": "Publications",
+    "section": "Conference abstracts",
+    "text": "Conference abstracts\nBasiliximab versus Alemtuzumab: The Association Between Induction Agent and Airway Complications Following Lung Transplantation\nFurukawa M, Chan EG, Harano T, Ryan J, Rivosecchi R, Morrell MR, Sanchez PG.\nAm J Transplant. 2021;21(Suppl 3). Abstract 434.\nLiver Dysfunction Following Lung Transplantation\nHyzny EJ, Chan EG, Ryan JP, Harano T, Morrell MR, Sanchez PG.\nAm J Transplant. 2021;21(Suppl 3). Abstract 196."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download CV (PDF)"
+  },
+  {
+    "objectID": "cv.html#professional-appointments",
+    "href": "cv.html#professional-appointments",
+    "title": "Curriculum Vitae",
+    "section": "Professional Appointments",
+    "text": "Professional Appointments\nStatistical Project Manager\nDepartment of Cardiothoracic Surgery\nUniversity of Pittsburgh Medical Center\nMarch 2018 – Present\nAssistant Professor of Psychiatry\nDepartment of Psychiatry\nUniversity of Pittsburgh\nAugust 2013 – December 2017"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\nM.S., Statistical Data Science\nTexas A&M University, College Station, TX\n2026\nPh.D., Psychology\nGeorgia State University, Atlanta, GA\n2009\nM.A., Psychology\nGeorgia State University, Atlanta, GA\n2006\nB.S., Psychology; B.A., Philosophy\nUniversity of Arizona, Tucson, AZ\n2001"
+  },
+  {
+    "objectID": "cv.html#postdoctoral-training",
+    "href": "cv.html#postdoctoral-training",
+    "title": "Curriculum Vitae",
+    "section": "Postdoctoral Training",
+    "text": "Postdoctoral Training\nNIH Individual National Research Service Award (F32)\nDiabetes and Neuroimaging\nUniversity of Pittsburgh\nMentor: Peter J. Gianaros, Ph.D.\n2011–2012\nNIH Institutional National Research Service Award\nCardiovascular Behavioral Medicine\nUniversity of Pittsburgh\nMentor: Peter J. Gianaros, Ph.D.\n2009–2011"
+  },
+  {
+    "objectID": "cv.html#statistical-expertise",
+    "href": "cv.html#statistical-expertise",
+    "title": "Curriculum Vitae",
+    "section": "Statistical Expertise",
+    "text": "Statistical Expertise\nStudy Design and Statistical Consulting\nClinical research design, statistical analysis plans, sample size and power estimation, endpoint selection, and interpretation of research findings.\nSurvival and Event History Analysis\nCox proportional hazards models, time-varying effects, competing risks, cumulative incidence functions, and multistate models.\nCausal Inference and Observational Research\nPropensity score methods, matching, inverse probability weighting, covariate balance assessment, and sensitivity analyses.\nRegression and Predictive Modeling\nGeneralized linear models, ordinal regression, restricted cubic splines, interaction effects, model validation, discrimination, and calibration.\nLongitudinal and Correlated Data\nLinear and generalized linear mixed-effects models, repeated measures, and longitudinal ordinal models.\nClinical Research Data Management\nREDCap database development, data validation, clinical registry integration, and analysis of institutional and national databases, including UNOS and NCDB.\nStatistical Computing and Reproducible Research\nR, Quarto, reproducible analytical workflows, and statistical visualization."
+  },
+  {
+    "objectID": "cv.html#research-funding",
+    "href": "cv.html#research-funding",
+    "title": "Curriculum Vitae",
+    "section": "Research Funding",
+    "text": "Research Funding\nPrincipal Investigator\nNational Institute of Diabetes and Digestive and Kidney Diseases (NIH/NIDDK)\nR03DK108976 | 2016–2017\nInsulin Modulation of fMRI Connectivity and Food Reward\nTotal funding: $134,666\nUniversity of Pittsburgh Physicians Foundation\n2017\nBrain Function in Depression and Insulin Resistance\nTotal funding: $50,000\nNational Institute of Diabetes and Digestive and Kidney Diseases (NIH/NIDDK)\nK01DK095759 | 2012–2016\nMesolimbic Contributions to Autonomic Dysregulation in Insulin Resistance\nTotal funding: $509,631\nNational Institute of Diabetes and Digestive and Kidney Diseases (NIH/NIDDK)\nF32DK091962 | 2011–2012\nNeurobiological Correlates of Autonomic Dysfunction and Insulin Resistance\nTotal funding: $52,316"
+  },
+  {
+    "objectID": "cv.html#honors-and-awards",
+    "href": "cv.html#honors-and-awards",
+    "title": "Curriculum Vitae",
+    "section": "Honors and Awards",
+    "text": "Honors and Awards\nNARSAD Young Investigator Grant\nBrain & Behavior Research Foundation, 2017\nAwarded but declined upon departure from faculty position.\nClinical Research Loan Repayment Award\nNational Institute of Diabetes and Digestive and Kidney Diseases\n2013, 2015"
+  },
+  {
+    "objectID": "cv.html#professional-service-and-affiliations",
+    "href": "cv.html#professional-service-and-affiliations",
+    "title": "Curriculum Vitae",
+    "section": "Professional Service and Affiliations",
+    "text": "Professional Service and Affiliations\nAd Hoc Journal Reviewer\nPeer reviewer for scientific and medical journals in clinical research, behavioral medicine, neuroscience, and biostatistics.\nCurrent Professional Membership\n\nAmerican Statistical Association\n\nPrevious Professional Memberships\n\nAmerican Diabetes Association\nAmerican Psychosomatic Society (now the Society for Biopsychosocial Science and Medicine)\nSociety for Psychophysiological Research\nSociety for Neuroscience"
+  },
+  {
+    "objectID": "cv.html#professional-development-and-continuing-education",
+    "href": "cv.html#professional-development-and-continuing-education",
+    "title": "Curriculum Vitae",
+    "section": "Professional Development and Continuing Education",
+    "text": "Professional Development and Continuing Education\nAmerican Statistical Association\nClinical Trials Certificate Program | In progress\nUniversity of Washington, Department of Biostatistics\nSummer Institute in Statistics for Clinical and Epidemiological Research (SISCER)\n\nMulti-State Models for Time-to-Event Data (2026)\nInstructor: Terry Therneau\nPropensity Scores (2025)\nInstructor: David A. Stephens\nDesign and Analysis of Clinical Trials (2025)\nInstructors: Michael Proschan and Pamela Shaw\n\nInstitute for Statistical and Data Science (Instats)\n\nRegression Modeling Strategies (2026)\nInstructors: Frank Harrell and Drew Levy"
+  },
+  {
+    "objectID": "cv.html#peer-reviewed-publications",
+    "href": "cv.html#peer-reviewed-publications",
+    "title": "John P. Ryan, Ph.D.",
+    "section": "Peer-Reviewed Publications",
+    "text": "Peer-Reviewed Publications"
+  },
+  {
+    "objectID": "cv.html#book-chapters-and-other-publications",
+    "href": "cv.html#book-chapters-and-other-publications",
+    "title": "Curriculum Vitae",
+    "section": "Book Chapters and Other Publications",
+    "text": "Book Chapters and Other Publications\nEncyclopedia Entries\nRyan JP, Aizenstein HJ. Magnetic Resonance Imaging (MRI). Encyclopedia of Behavioral Medicine. Springer. 2013 edition | 2020 edition\nRyan JP, King TZ. Damasio, Antonio R. (1944–). Encyclopedia of Clinical Neuropsychology. Springer. 2011 edition | 2018 edition\nRyan JP, King TZ. Goldstein, Kurt (1878–1965). Encyclopedia of Clinical Neuropsychology. Springer. 2011 edition | 2018 edition\nRyan JP, King TZ. Goodglass, Harold (1920–2002). Encyclopedia of Clinical Neuropsychology. Springer. 2011 edition | 2018 edition\nInvited Reviews and Commentaries\nEverson-Rose SA, Ryan JP. (2015). Diabetes, obesity and the brain: New developments in biobehavioral medicine. Psychosomatic Medicine, 77, 612–615.\nRyan JP, Fine DF, Rosano C. (2014). Type 2 diabetes and cognitive impairment: Contributions from neuroimaging. Journal of Geriatric Psychiatry and Neurology, 27, 47–55.\nDoctoral Dissertation\nRyan JP. (2009). Self-esteem, failure feedback, and physiological reactivity: Implications for working memory and aggression. Georgia State University."
+  },
+  {
+    "objectID": "cv.html#invited-presentations",
+    "href": "cv.html#invited-presentations",
+    "title": "Curriculum Vitae",
+    "section": "Invited Presentations",
+    "text": "Invited Presentations\nInsulin Resistance and Brain Responses to Taste\nDepartment of Psychiatry Research Day\nUniversity of Pittsburgh, June 2016\nLimbic Alterations in Insulin Resistance: Understanding Functional Abnormalities on the Road to Diabetes\nDepartment of Psychiatry\nUniversity of Pittsburgh, March 2013"
+  },
+  {
+    "objectID": "cv.html#publications",
+    "href": "cv.html#publications",
+    "title": "Curriculum Vitae",
+    "section": "Publications",
+    "text": "Publications"
+  },
+  {
+    "objectID": "cv.html#section",
+    "href": "cv.html#section",
+    "title": "Curriculum Vitae",
+    "section": "2026",
+    "text": "2026\nImage-guided radiofrequency ablation for treatment of stage I non-small cell lung cancer in 111 high-risk patients: Analysis of prognostic variables\nChristie I, Luketich JD, Schuchert MJ, Slingerland A, Gooding WE, Ryan J, Awais O, Levy R, Sarkaria I, Christie NA, Pennathur A.\nJ Thorac Cardiovasc Surg. 2026;171(2):500-509.e1. DOI\nDiagnostic Outcomes of Robotic Bronchoscopy in a Multidisciplinary, Multi-hospital Lung Nodule Program\nDeitz RL, Ryan JP, Rubino T, Mazur SN, Kelsom C, Awais O, Baker N, Witek TD, Schuchert MJ, Dhupar R, Kovacs SP, Levy RM.\nJ Surg Res. 2026;324:210-220. DOI\nA Phase III Randomized Controlled Trial of Pyloroplasty Versus No Pyloroplasty in Patients Undergoing Minimally Invasive Esophagectomy or Robot-assisted Minimally Invasive Esophagectomy\nLuketich JD, Sarkaria ID, Levy RM, Alicuben ET, Gooding WE, Davis PL, Awais O, Christie NA, Levesque RL, Ward J, Ryan JP, Schuchert MJ, Pennathur A.\nAnn Surg. 2026;283(4):569-580. DOI"
+  },
+  {
+    "objectID": "cv.html#section-1",
+    "href": "cv.html#section-1",
+    "title": "Curriculum Vitae",
+    "section": "2025",
+    "text": "2025\nThe Relationship Between Ex Vivo Lung Perfusion Strategies and Transplantation Outcomes: Insights From the United Network for Organ Sharing Data\nAlzahrani A, Noda K, Chan EG, Ryan JP, Furukawa M, Hage CA, Sanchez PG.\nTransplantation. 2025;109(6):1016-1025. DOI\nThe length of the warm ischemic interval in lung donation after circulatory death does not impact post-transplantation outcomes\nAlzahrani A, Noda K, Chan EG, Ryan JP, Furukawa M, Sanchez PG.\nJHLT Open. 2025;8:100244. DOI\nLung transplantation after ex vivo lung perfusion in high-risk recipients: A propensity-score matched analysis of a national database\nChan EG, Deitz RL, Donohue JK, Ryan JP, Suzuki Y, Furukawa M, Noda K, Sanchez PG.\nJ Thorac Cardiovasc Surg. 2025;170(1):96-106.e4. DOI\nBloodless lung transplantation: Comparison between 2 central venoarterial extracorporeal membrane oxygenation anticoagulation strategies and their impact on lung transplant outcomes\nChan EG, Deitz RL, Ryan JP, Suzuki Y, Hage CA, Furukawa M, Noda K, Subramaniam K, Sanchez PG.\nJ Thorac Cardiovasc Surg. 2025;169(6):1620-1628. DOI\nAdoption of a semi-elective lung transplantation practice by safely extending cold ischemic times\nDeitz RL, Chan EG, Ryan JP, Coster JN, Furukawa M, Hage CA, Sanchez PG.\nJ Thorac Cardiovasc Surg. 2025;169(3):813-821. DOI\nOutcomes of lung transplantation for scleroderma versus other indications: Insigts from a single center\nFurukawa M, Chan EG, Ryan JP, Hage CA, Sanchez PG.\nJHLT Open. 2025;8:100266. DOI\nUtilization and outcomes of lung transplant from donors with cancer: a UNOS study\nGuo Y, Noda K, Furukawa M, Ryan JP, Sanchez PG.\nJ Thorac Dis. 2025;17(10):7865-7874. DOI\nImpact on post-transplantation outcomes in pediatric patients undergoing heart-lung transplantation by recipient age at the time of transplantation\nSainathan S, Mulinari L, Ryan J.\nAnn Pediatr Cardiol. 2025;18(3):217-223. DOI\nPredicting Primary Graft Dysfunction in Systemic Sclerosis Lung Transplantation Using Machine-Learning and CT Features\nSingh J, Meng X, Leader JK, Ryan J, Pu L, Deitz R, Chan EG, Shigemura N, Hage CA, Sanchez PG, Pu J.\nClin Transplant. 2025;39(7):e70217. DOI\nExtracorporeal Membranous Oxygenation Associated With Tracheal Procedures: An Extracorporeal Life Support Organization (ELSO) Registry Analysis\nSuzuki Y, Christie IG, Chan EG, Ryan J, Schuchert MJ, Murray HN, Furukawa M, Sanchez PG.\nASAIO J. 2025;71(8):675-681. DOI\nLung transplant bridging strategies in patients with idiopathic pulmonary fibrosis: An SRTR database analysis\nSuzuki Y, Deitz RL, Ryan J, Chan E, Furukawa M, Hage C, Sanchez PG.\nJHLT Open. 2025;9:100291. DOI\nExtracorporeal membrane oxygenation after lung transplant: An ELSO registry analysis\nSuzuki Y, Radhakrishnan R, Mao RD, Ryan J, Wisniewski A, Carrott P, Chan EG, Lynch W, Loor G, Chatterjee S, Furukawa M, Sanchez PG.\nPerfusion. 2025;40(8):1780-1788. DOI"
+  },
+  {
+    "objectID": "cv.html#section-2",
+    "href": "cv.html#section-2",
+    "title": "Curriculum Vitae",
+    "section": "2024",
+    "text": "2024\nEffects of Intraoperative Support Strategies on Endothelial Injury and Clinical Lung Transplant Outcomes\nCoster JN, Noda K, Ryan JP, Chan EG, Furukawa M, Luketich JD, Sanchez PG.\nSemin Thorac Cardiovasc Surg. 2024;36(3):358-368. DOI\nPerformance status at the time of lung retransplant predicts long-term function\nDeitz RL, Clifford S, Ryan JP, Chan EG, Coster JN, Furukawa M, Hage CA, Sanchez PG.\nClin Transplant. 2024;38(4):e15310. DOI\nEvolution of extracorporeal membrane oxygenation trigger criteria in COVID-19 acute respiratory distress syndrome\nDeitz RL, Thorngren CK, Seese LM, Ryan JP, Ramanan R, Sanchez PG, Murray H.\nJ Thorac Cardiovasc Surg. 2024;167(4):1333-1343. DOI\nLung transplantation in HIV seropositive recipients: An analysis of the UNOS registry\nDonohue JK, Chan EG, Clifford S, Ryan JP, Furukawa M, Haidar G, Bertani A, Hage CA, Sanchez PG.\nClin Transplant. 2024;38(1):e15246. DOI\nEx vivo lung perfusion in donation after circulatory death: A post hoc analysis of the Normothermic Ex Vivo Lung Perfusion as an Assessment of Extended/Marginal Donors Lungs trial\nGouchoe DA, Sanchez PG, D’Cunha J, Bermudez CA, Daneshmand MA, Davis RD, Hartwig MG, Wozniak TC, Kon ZN, Griffith BP, Lynch WR, Machuca TN, Weyant MJ, Jessen ME, Mulligan MS, D’Ovidio F, Camp PC, Cantu E, Whitson BA, NOVEL and NOVEL Extension Trial Investigators (group investigator: Ryan JP).\nJ Thorac Cardiovasc Surg. 2024;168(3):724-734.e7. DOI\nUtilization of the Liver-First Approach in Combined Lung-Liver Transplant Provides Comparable Outcomes to the Traditional Lung-First Approach: A UNOS Study\nGuo Y, Ryan J, Chan E, Furukawa M, Hage CA, Sanchez PG.\nClin Transplant. 2024;38(11):e70003. DOI\nVeno-Venous Extracorporeal Membrane Oxygenation Support for Severe Primary Graft Dysfunction Is Associated With Reduced Airway Complications After Lung Transplantation\nNoda K, Jawad-Makki MH, Chan EG, Ryan J, Furukawa M, Hage CA, Sanchez PG.\nClin Transplant. 2024;38(11):e70029. DOI\nInfluence of cardiac diagnosis on outcomes of pediatric heart-lung transplantation\nSainathan S, Ryan J, Mullinari L, Sanchez P.\nClin Transplant. 2024;38(4):e15318. DOI\nLung transplantation in primary pulmonary arterial hypertension and pulmonary venous hypertension\nSainathan S, Ryan J, Mullinari L, Sanchez P.\nClin Transplant. 2024;38(1):e15158. DOI\nCT-Based Lung Size Matching in Delayed Chest Closure for Systemic Sclerosis Lung Transplantation\nSingh J, Meng X, Leader JK, Ryan J, Chan EG, Shigemura N, Hage CA, Sanchez PG, Pu J.\nClin Transplant. 2024;38(12):e70041. DOI"
+  },
+  {
+    "objectID": "cv.html#section-3",
+    "href": "cv.html#section-3",
+    "title": "Curriculum Vitae",
+    "section": "2023",
+    "text": "2023\nIntraoperative Support for Primary Bilateral Lung Transplantation: A Propensity-Matched Analysis\nChan EG, Hyzny EJ, Furukawa M, Ryan JP, Subramaniam K, Morrell MR, Pilewski J, Luketich JD, Sanchez PG.\nAnn Thorac Surg. 2023;115(3):743-749. DOI\nPostoperative Acute Kidney Injury and Long-Term Outcomes After Lung Transplantation\nChan EG, Pan G, Clifford S, Hyzny EJ, Furukawa M, Coster JN, Ryan JP, Gomez H, Sanchez PG.\nAnn Thorac Surg. 2023;116(5):1056-1062. DOI\nWaitlist Mortality and Extracorporeal Membrane Oxygenation Bridge to Lung Transplant\nDeitz RL, Emerel L, Chan EG, Ryan JP, Hyzny E, Furukawa M, Sanchez PG.\nAnn Thorac Surg. 2023;116(1):156-162. DOI\nImpact of gastro-jejunostomy tube in lung transplant patients: a propensity-matched analysis\nFurukawa M, Chan EG, Ryan JP, Coster JN, Sanchez PG.\nInterdiscip Cardiovasc Thorac Surg. 2023;37(3):ivad149. DOI\nLung transplantation from donation after circulatory death, evolution, and current status in the United States\nFurukawa M, Noda K, Chan EG, Ryan JP, Coster JN, Sanchez PG.\nClin Transplant. 2023;37(3):e14884. DOI\nRisk Factors and Outcomes of Postoperative Hepatic Dysfunction After Lung Transplantation\nHyzny EJ, Chan EG, Malik SM, Morrell M, Furukawa M, Ryan JP, Sanchez PG.\nAnn Thorac Surg. 2023;116(6):1277-1284. DOI\nLung Transplantation Outcomes in Recipients Aged 70 Years or Older and the Impact of Center Volume\nIyanna N, Chan EG, Ryan JP, Furukawa M, Coster JN, Hage CA, Sanchez PG.\nJ Clin Med. 2023;12(16):5372. DOI\nDevelopment and Validation of a Machine Learning Model to Identify Patients Before Surgery at High Risk for Postoperative Adverse Events\nMahajan A, Esper S, Oo TH, McKibben J, Garver M, Artman J, Klahre C, Ryan J, Sadhasivam S, Holder-Murray J, Marroquin OC.\nJAMA Netw Open. 2023;6(7):e2322285. DOI\nUtilization of machine learning to model the effect of blood product transfusion on short-term lung transplant outcomes\nMelnyk V, Xu W, Ryan JP, Karim HT, Chan EG, Mahajan A, Subramaniam K.\nClin Transplant. 2023;37(6):e14961. DOI\nSingle-center experience of ex vivo lung perfusion and subsequent lung transplantation\nNoda K, Chan EG, Furukawa M, Ryan JP, Clifford S, Luketich JD, Sanchez PG, UPMC EVLP Group.\nClin Transplant. 2023;37(2):e14901. DOI\nOutcomes of heart-lung transplantation in Eisenmenger syndrome compared to primary pulmonary hypertension\nSainathan S, Ryan J, Said S, Mullinari L, Sanchez P.\nAsian Cardiovasc Thorac Ann. 2023;31(3):180-187. DOI"
+  },
+  {
+    "objectID": "cv.html#section-4",
+    "href": "cv.html#section-4",
+    "title": "Curriculum Vitae",
+    "section": "2022",
+    "text": "2022\nOutcomes following lung re-transplantation in patients with cystic fibrosis\nChan EG, Hyzny EJ, Ryan JP, Morrell MR, Pilewski J, Sanchez PG.\nJ Cyst Fibros. 2022;21(3):482-488. DOI\nTranspulmonary gradient as a predictor for outcomes after lung transplantation\nChan EG, Madde A, Furukawa M, Coster JN, Ryan J, Luketich JD, Sanchez PG.\nShanghai Chest. 2022;6:2. DOI\nRisk factors of bronchial dehiscence after primary lung transplantation\nFurukawa M, Chan EG, Morrell MR, Ryan JP, Rivosecchi RM, Iasella CJ, Lendermon EA, Pilewski JM, Sanchez PG.\nJ Card Surg. 2022;37(4):950-957. DOI\nInduction Strategies in Lung Transplantation: Alemtuzumab vs. Basiliximab a Single-Center Experience\nFurukawa M, Chan EG, Ryan JP, Hyzny EJ, Sacha LM, Coster JN, Pilewski JM, Lendermon EA, Kilaru SD, McDyer JF, Sanchez PG.\nFront Immunol. 2022;13:864545. DOI\nA Program to Reduce Post-Operative Opioid Prescribing at a Veteran’s Affairs Hospital\nHlavin C, Muluk S, Muluk V, Ryan J, Wagner J, Dhupar R.\nJ Clin Med. 2022;11(18):5453. DOI"
+  },
+  {
+    "objectID": "cv.html#section-5",
+    "href": "cv.html#section-5",
+    "title": "Curriculum Vitae",
+    "section": "2021",
+    "text": "2021\nTrends in Lung Transplantation Practices Across the United States During the COVID-19 Pandemic\nChan EG, Chan PG, Harano T, Ryan JP, Morrell MR, Sanchez PG.\nTransplantation. 2021;105(1):187-192. DOI\nNational Trends in Extended Criteria Donor Utilization and Outcomes for Lung Transplantation\nChristie IG, Chan EG, Ryan JP, Harano T, Morrell M, Luketich JD, Sanchez PG.\nAnn Thorac Surg. 2021;111(2):421-426. DOI\nPlatelet transfusion is associated with 90-day and 1-year mortality for adult patients requiring veno-arterial extracorporeal membrane oxygenation\nEsper SA, Wallisch WJ 4th, Ryan J, Sanchez P, Sciortino C, Murray H, Arlia P, D’Cunha J, Mahajan A, Triulzi D, Subramaniam K.\nVox Sang. 2021;116(4):440-450. DOI\nLung transplantation for the treatment of irreversible acute respiratory distress syndrome\nHarano T, Ryan JP, Chan EG, Noda K, Morrell MR, Luketich JD, Sanchez PG.\nClin Transplant. 2021;35(2):e14182. DOI\nExtracorporeal Membrane Oxygenation for Primary Graft Dysfunction After Lung Transplantation\nHarano T, Ryan JP, Morrell MR, Luketich JD, Sanchez PG.\nASAIO J. 2021;67(9):1071-1078. DOI\nPrognostic Difference of Pleural versus Distant Metastasis after Surgery for Lung Cancer\nJoubert KD, Okusanya OT, Mazur S, Ryan JP, Ekeke CN, Schuchert MJ, Soloff AC, Dhupar R.\nJ Clin Med. 2021;10(21):4846. DOI\nExperimental respiratory exposure to putative Gulf War toxins promotes persistent alveolar macrophage recruitment and pulmonary inflammation\nPowers AA, Jones KE, Eisenberg SH, Rigatti LH, Ryan JP, Luketich JD, Lotze MT, LaRue AC, Dhupar R, Soloff AC.\nLife Sci. 2021;282:119839. DOI\nComparison of Anticoagulation Strategies in Patients Requiring Venovenous Extracorporeal Membrane Oxygenation: Heparin Versus Bivalirudin\nRivosecchi RM, Arakelians AR, Ryan J, Murray H, Ramanan R, Gomez H, Phillips D, Sciortino C, Arlia P, Freeman D, Sappington PL, Sanchez PG.\nCrit Care Med. 2021;49(7):1129-1136. DOI\nOutcome of Bridge to Lung Transplantation With Extracorporeal Membrane Oxygenation in Pediatric Patients 12 Years and Older\nSainathan S, Ryan J, Sharma M, Harano T, Morell V, Sanchez P.\nAnn Thorac Surg. 2021;112(4):1083-1088. DOI"
+  },
+  {
+    "objectID": "cv.html#section-6",
+    "href": "cv.html#section-6",
+    "title": "Curriculum Vitae",
+    "section": "2020",
+    "text": "2020\nRoutine deep vein thrombosis screening after lung transplantation: Incidence and risk factors\nJorge A, Sanchez PG, Hayanga JWA, Pilewski JM, Morrell M, Tuft M, Ryan J, D’Cunha J.\nJ Thorac Cardiovasc Surg. 2020;159(3):1142-1150. DOI\nTriptolide-induced apoptosis in non-small cell lung cancer via a novel miR204-5p/Caveolin-1/Akt-mediated pathway\nPhilips BJ, Kumar A, Burki S, Ryan JP, Noda K, D’Cunha J.\nOncotarget. 2020;11(28):2793-2806. DOI"
+  },
+  {
+    "objectID": "cv.html#section-7",
+    "href": "cv.html#section-7",
+    "title": "Curriculum Vitae",
+    "section": "2018",
+    "text": "2018\nBasal ganglia cerebral blood flow associates with psychomotor speed in adults with type 1 diabetes\nRyan JP, Aizenstein HJ, Orchard TJ, Nunley KA, Karim H, Rosano C.\nBrain Imaging Behav. 2018;12(5):1271-1278. DOI\nInsulin sensitivity predicts brain network connectivity following a meal\nRyan JP, Karim HT, Aizenstein HJ, Helbling NL, Toledo FGS.\nNeuroimage. 2018;171:268-276. DOI"
+  },
+  {
+    "objectID": "cv.html#section-8",
+    "href": "cv.html#section-8",
+    "title": "Curriculum Vitae",
+    "section": "2015",
+    "text": "2015\nBrainstem morphological changes in Alzheimer’s disease\nLee JH, Ryan J, Andreescu C, Aizenstein H, Lim HK.\nNeuroreport. 2015;26(7):411-415. DOI\nWhite matter hyperintensities in middle-aged adults with childhood-onset type 1 diabetes\nNunley KA, Ryan CM, Orchard TJ, Aizenstein HJ, Jennings JR, Ryan J, Zgibor JC, Boudreau RM, Costacou T, Maynard JD, Miller RG, Rosano C.\nNeurology. 2015;84(20):2062-2069. DOI\nAge of Childhood Onset in Type 1 Diabetes and Functional Brain Connectivity in Midlife\nRyan JP, Aizenstein HJ, Orchard TJ, Ryan CM, Saxton JA, Fine DF, Nunley KA, Rosano C.\nPsychosom Med. 2015;77(6):622-630. DOI"
+  },
+  {
+    "objectID": "cv.html#section-9",
+    "href": "cv.html#section-9",
+    "title": "Curriculum Vitae",
+    "section": "2013",
+    "text": "2013\nCerebral blood flow links insulin resistance and baroreflex sensitivity\nRyan JP, Sheu LK, Verstynen TD, Onyewuenyi IC, Gianaros PJ.\nPLoS One. 2013;8(12):e83288. DOI\nProbing Prejudice with Startle Eyeblink Modification: A Marker of Attention, Emotion, or Both?\nVanman EJ, Ryan JP, Pedersen WC, Ito TA.\nInt J Psychol Res (Medellin). 2013;6:30-41. DOI"
+  },
+  {
+    "objectID": "cv.html#section-10",
+    "href": "cv.html#section-10",
+    "title": "Curriculum Vitae",
+    "section": "2012",
+    "text": "2012\nA neural circuitry linking insulin resistance to depressed mood\nRyan JP, Sheu LK, Critchley HD, Gianaros PJ.\nPsychosom Med. 2012;74(5):476-482. DOI"
+  },
+  {
+    "objectID": "cv.html#section-11",
+    "href": "cv.html#section-11",
+    "title": "Curriculum Vitae",
+    "section": "2011",
+    "text": "2011\nGlucose administration enhances fMRI brain activation and connectivity related to episodic memory encoding for neutral and emotional stimuli\nParent MB, Krebs-Kraft DL, Ryan JP, Wilson JS, Harenski C, Hamann S.\nNeuropsychologia. 2011;49(5):1052-1066. DOI\nResting state functional connectivity within the cingulate cortex jointly predicts agreeableness and stressor-evoked cardiovascular reactivity\nRyan JP, Sheu LK, Gianaros PJ.\nNeuroimage. 2011;55(1):363-370. DOI"
+  },
+  {
+    "objectID": "cv.html#section-12",
+    "href": "cv.html#section-12",
+    "title": "Curriculum Vitae",
+    "section": "2002",
+    "text": "2002\nFrontal brain activity predicts individual performance in an associative memory exclusion test\nVan Petten C, Luka BJ, Rubin SR, Ryan JP.\nCereb Cortex. 2002;12(11):1180-1192. DOI"
+  },
+  {
+    "objectID": "cv.html#conference-abstracts",
+    "href": "cv.html#conference-abstracts",
+    "title": "Curriculum Vitae",
     "section": "Conference abstracts",
     "text": "Conference abstracts\nBasiliximab versus Alemtuzumab: The Association Between Induction Agent and Airway Complications Following Lung Transplantation\nFurukawa M, Chan EG, Harano T, Ryan J, Rivosecchi R, Morrell MR, Sanchez PG.\nAm J Transplant. 2021;21(Suppl 3). Abstract 434.\nLiver Dysfunction Following Lung Transplantation\nHyzny EJ, Chan EG, Ryan JP, Harano T, Morrell MR, Sanchez PG.\nAm J Transplant. 2021;21(Suppl 3). Abstract 196."
   }

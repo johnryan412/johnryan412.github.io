@@ -275,3 +275,57 @@ body.publications #TOC {
   font-size: 0.9rem;
   line-height: 1.5;
 }
+
+/* Curriculum Vitae */
+
+body.cv main.content {
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+/* CV title */
+
+body.cv h1.title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Section headings */
+
+body.cv main.content h2 {
+  font-size: 1.4rem;
+  margin-top: 1.8rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Individual entries */
+
+body.cv main.content p {
+  font-size: 0.95rem;
+  line-height: 1.45;
+  margin-bottom: 0.9rem;
+}
+
+/* Position titles and degrees */
+
+body.cv main.content strong {
+  font-weight: 600;
+  color: var(--heading);
+}
+
+/* Lists */
+
+body.cv main.content li {
+  font-size: 0.95rem;
+  line-height: 1.45;
+  margin-bottom: 0.3rem;
+}
+
+/* Table of contents */
+
+body.cv #TOC {
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
