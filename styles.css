@@ -228,3 +228,50 @@ div.quarto-about-trestles .about-entity .about-link:hover {
     white-space: normal;
   }
 }
+
+/* Publications page */
+
+body.publications main.content section.level2 > p {
+  font-size: 0.98rem;
+  line-height: 1.5;
+  margin-bottom: 1.75rem;
+  color: #454d55;
+}
+
+/* Publication titles */
+
+body.publications section.level2 p > strong:first-child > a {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* Author emphasis */
+
+body.publications section.level2 p strong {
+  font-weight: 700;
+  color: var(--heading);
+}
+
+/* Journal names */
+
+body.publications section.level2 p em {
+  color: #555e66;
+}
+
+/* Year headings */
+
+body.publications main.content h2 {
+  font-size: 1.65rem;
+  margin-top: 2.5rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Year navigation */
+
+body.publications #TOC {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
