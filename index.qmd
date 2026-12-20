@@ -1,30 +1,41 @@
 ---
-title: "John Ryan, Ph.D."
+title: "John P. Ryan, Ph.D."
+subtitle: |
+  Statistician<br>
+  Department of Cardiothoracic Surgery<br>
+  University of Pittsburgh Medical Center
 page-type: about
 about:
   template: trestles
   image: headshot.JPG
   image-shape: rectangle
   image-width: 12em
+  links:
+    - icon: envelope
+      aria-label: Email
+      href: mailto:jpryan28@gmail.com
+    - icon: mortarboard-fill
+      aria-label: Google Scholar
+      href: https://scholar.google.com/citations?user=hxDPN2wAAAAJ
+    - icon: person-badge
+      aria-label: ORCID
+      href: https://orcid.org/0000-0003-4466-4418
+    - icon: github
+      aria-label: GitHub
+      href: https://github.com/johnryan412
+    - icon: linkedin
+      aria-label: LinkedIn
+      href: https://www.linkedin.com/in/john-ryan-58152bab/
 ---
 
-## Education
+I am a statistician in the [Department of Cardiothoracic Surgery](https://www.ctsurgery.pitt.edu/) at the University of Pittsburgh Medical Center (UPMC), where I lead the design, analysis, and interpretation of clinical research studies in [thoracic surgery](https://www.ctsurgery.pitt.edu/divisions/division-thoracic-and-foregut-surgery) and [lung transplantation](https://www.ctsurgery.pitt.edu/divisions/division-cardiothoracic-transplantation).
 
-**Georgia State University** \| Psychology, PhD\
-Atlanta, GA \| 2009
+My work focuses on understanding factors associated with patient outcomes following surgical interventions, particularly lung cancer resection, esophagectomy, and lung transplantation. My methodological interests include survival analysis, causal inference, longitudinal modeling, and clinical trial design.
 
-**Texas A&M University** \| Statistics, MS\
-College Station, TX \| 2026
+I originally trained as a psychologist, completing my Ph.D. at Georgia State University and a postdoctoral fellowship in cardiovascular behavioral medicine at the University of Pittsburgh. I subsequently served as an Assistant Professor of Psychiatry, where my research focused on the relationship between insulin resistance, brain function, and dementia risk. My research was supported by the National Institutes of Health through an individual postdoctoral fellowship (F32), a career development award (K01), and a research grant (R03). 
 
-**University of Arizona** \| Psychology, Philosophy, BA, BS\
-Tucson, AZ \| 2001
+In 2018, I transitioned to applied biostatistics in cardiothoracic surgery and subsequently earned an M.S. in Statistical Data Science from Texas A&M University. I am currently completing the American Statistical Association's Clinical Trials Certificate Program.
 
-## Experience
+My experience as both an NIH-funded investigator and a statistical collaborator informs my approach to research, from the development of clinically meaningful questions and study design through analysis, interpretation, and publication.
 
-**UPMC**\
-Department of Cardiothoracic Surgery\
-Statistical Project Manager — March 2018 – presents
-
-**University of Pittsburgh**\
-Department of Psychiatry\
-Assistant Professor — August 2013 – December 2017
+Outside of work, I am an avid opera enthusiast, a member of the [Wagner Society of New York](https://wagnersocietyny.org/), and a contributor to [*Parterre Box*](https://parterre.com/author/h_badger/). Originally from Nebraska, I enjoy spending part of each summer at the lake in Minnesota.

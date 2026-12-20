@@ -1,0 +1,280 @@
+---
+title: "John P. Ryan, Ph.D."
+format:
+  html:
+    title: "Curriculum Vitae"
+    toc: true
+    toc-title: "Contents"
+    toc-depth: 2
+    page-layout: article
+    body-classes: cv
+    format-links: false
+  typst:
+    papersize: us-letter
+    mainfont: Georgia
+    fontsize: 11pt
+    margin:
+      x: 0.85in
+      y: 0.8in
+    include-before-body:
+      text: |
+        #show heading: it => {
+          set text(
+            size: 14pt,
+            weight: "bold",
+            fill: rgb("#20364b")
+          )
+          block(
+            width: 100%,
+            above: 1.2em,
+            below: 0.7em,
+            inset: (bottom: 5pt),
+            stroke: (bottom: 0.5pt + rgb("#b8c5cf"))
+          )[
+            #it.body
+          ]
+        }
+editor: source
+---
+::: {.content-visible when-format="html"}
+[Download CV (PDF)](cv.pdf){.btn .btn-outline-primary download="John_Ryan_CV.pdf"}
+:::
+```{=typst}
+#align(center)[
+  #set text(size: 10pt, fill: rgb("#45596b"))
+  #link("mailto:jpryan28@gmail.com")[jpryan28\@gmail.com]
+  #h(0.6em) · #h(0.6em)
+  #link("https://johnryan412.github.io/")[Website]
+  #h(0.6em) · #h(0.6em)
+  #link("https://orcid.org/0000-0003-4466-4418")[ORCID]
+]
+```
+
+## Professional Appointments
+
+**Statistical Project Manager**  
+Department of Cardiothoracic Surgery  
+University of Pittsburgh Medical Center  
+March 2018 – Present
+
+**Assistant Professor of Psychiatry**  
+Department of Psychiatry  
+University of Pittsburgh  
+August 2013 – December 2017
+
+## Education
+
+**M.S., Statistical Data Science**  
+Texas A&M University, College Station, TX  
+2026
+
+**Ph.D., Psychology**  
+Georgia State University, Atlanta, GA  
+2009
+
+**M.A., Psychology**  
+Georgia State University, Atlanta, GA  
+2006
+
+**B.S., Psychology; B.A., Philosophy**  
+University of Arizona, Tucson, AZ  
+2001
+
+## Postdoctoral Training
+
+**NIH Individual National Research Service Award (F32)**  
+Diabetes and Neuroimaging  
+University of Pittsburgh  
+Mentor: Peter J. Gianaros, Ph.D.  
+2011–2012
+
+**NIH Institutional National Research Service Award**  
+Cardiovascular Behavioral Medicine  
+University of Pittsburgh  
+Mentor: Peter J. Gianaros, Ph.D.  
+2009–2011
+
+## Statistical Expertise
+
+**Study Design and Statistical Consulting**  
+Clinical research design, statistical analysis plans, sample size and power estimation, endpoint selection, and interpretation of research findings.
+
+**Survival and Event History Analysis**  
+Cox proportional hazards models, time-varying effects, competing risks, cumulative incidence functions, and multistate models.
+
+**Causal Inference and Observational Research**  
+Propensity score methods, matching, inverse probability weighting, covariate balance assessment, and sensitivity analyses.
+
+**Regression and Predictive Modeling**  
+Generalized linear models, ordinal regression, restricted cubic splines, interaction effects, model validation, discrimination, and calibration.
+
+**Longitudinal and Correlated Data**  
+Linear and generalized linear mixed-effects models, repeated measures, and longitudinal ordinal models.
+
+**Clinical Research Data Management**  
+REDCap database development, data validation, clinical registry integration, and analysis of institutional and national databases, including UNOS and NCDB.
+
+**Statistical Computing and Reproducible Research**  
+R, Quarto, reproducible analytical workflows, and statistical visualization.
+
+## Research Funding
+
+**Principal Investigator**
+
+**National Institute of Diabetes and Digestive and Kidney Diseases (NIH/NIDDK)**  
+[R03DK108976](https://reporter.nih.gov/project-details/9237265) | 2016–2017  
+*Insulin Modulation of fMRI Connectivity and Food Reward*  
+Total funding: $134,666
+
+**University of Pittsburgh Physicians Foundation**  
+2017  
+*Brain Function in Depression and Insulin Resistance*  
+Total funding: $50,000
+
+**National Institute of Diabetes and Digestive and Kidney Diseases (NIH/NIDDK)**  
+[K01DK095759](https://reporter.nih.gov/project-details/8846105) | 2012–2016  
+*Mesolimbic Contributions to Autonomic Dysregulation in Insulin Resistance*  
+Total funding: $509,631
+
+**National Institute of Diabetes and Digestive and Kidney Diseases (NIH/NIDDK)**  
+[F32DK091962](https://reporter.nih.gov/project-details/8121855) | 2011–2012  
+*Neurobiological Correlates of Autonomic Dysfunction and Insulin Resistance*  
+Total funding: $52,316
+
+## Honors and Awards
+
+**NARSAD Young Investigator Grant**  
+Brain & Behavior Research Foundation, 2017  
+Awarded but declined upon departure from faculty position.
+
+**Clinical Research Loan Repayment Award**  
+National Institute of Diabetes and Digestive and Kidney Diseases  
+2013, 2015
+
+## Professional Service and Affiliations
+
+**Ad Hoc Journal Reviewer**  
+Peer reviewer for scientific and medical journals in clinical research, behavioral medicine, neuroscience, and biostatistics.
+
+**Current Professional Membership**
+
+- American Statistical Association
+
+**Previous Professional Memberships**
+
+- American Diabetes Association
+- American Psychosomatic Society (now the Society for Biopsychosocial Science and Medicine)
+- Society for Psychophysiological Research
+- Society for Neuroscience
+
+## Professional Development and Continuing Education
+
+**American Statistical Association**  
+Clinical Trials Certificate Program | In progress
+
+**University of Washington, Department of Biostatistics**  
+Summer Institute in Statistics for Clinical and Epidemiological Research (SISCER)
+
+- Multi-State Models for Time-to-Event Data (2026)  
+  *Instructor: Terry Therneau*
+- Propensity Scores (2025)  
+  *Instructor: David A. Stephens*
+- Design and Analysis of Clinical Trials (2025)  
+  *Instructors: Michael Proschan and Pamela Shaw*
+
+**Institute for Statistical and Data Science (Instats)**
+
+- Regression Modeling Strategies (2026)  
+  *Instructors: Frank Harrell and Drew Levy*
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+## Publications
+
+```{=typst}
+#[
+#set text(size: 10pt)
+#set par(justify: false, leading: 0.55em)
+#show par: it => block(breakable: false, it)
+#show strong: it => it.body
+#show regex("\\bRyan JP?\\b"): set text(weight: "bold")
+#show heading: it => block(
+  above: 0.8em,
+  below: 0.4em,
+  sticky: true
+)[
+  #text(size: 11pt, weight: "bold", fill: rgb("#20364b"))[#it.body]
+]
+```
+
+{{< include _publications.qmd >}}
+
+```{=typst}
+]
+```
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+## Book Chapters and Other Publications
+
+**Encyclopedia Entries**
+
+**Ryan JP**, Aizenstein HJ. Magnetic Resonance Imaging (MRI). 
+*Encyclopedia of Behavioral Medicine*. Springer. 
+[2013 edition](https://doi.org/10.1007/978-1-4419-1005-9_813) | 
+[2020 edition](https://doi.org/10.1007/978-3-030-39903-0_813)
+
+**Ryan JP**, King TZ. Damasio, Antonio R. (1944–). 
+*Encyclopedia of Clinical Neuropsychology*. Springer. 
+[2011 edition](https://doi.org/10.1007/978-0-387-79948-3_612) | 
+[2018 edition](https://doi.org/10.1007/978-3-319-57111-9_612)
+
+**Ryan JP**, King TZ. Goldstein, Kurt (1878–1965). 
+*Encyclopedia of Clinical Neuropsychology*. Springer. 
+[2011 edition](https://doi.org/10.1007/978-0-387-79948-3_620) | 
+[2018 edition](https://doi.org/10.1007/978-3-319-57111-9_620)
+
+**Ryan JP**, King TZ. Goodglass, Harold (1920–2002). 
+*Encyclopedia of Clinical Neuropsychology*. Springer. 
+[2011 edition](https://doi.org/10.1007/978-0-387-79948-3_621) | 
+[2018 edition](https://doi.org/10.1007/978-3-319-57111-9_621)
+
+**Invited Reviews and Commentaries**
+
+Everson-Rose SA, **Ryan JP**. (2015). Diabetes, obesity and the brain: New developments in biobehavioral medicine. *Psychosomatic Medicine*, 77, 612–615.
+
+**Ryan JP**, Fine DF, Rosano C. (2014). Type 2 diabetes and cognitive impairment: Contributions from neuroimaging. *Journal of Geriatric Psychiatry and Neurology*, 27, 47–55.
+
+**Doctoral Dissertation**
+
+**Ryan JP**. (2009). *Self-esteem, failure feedback, and physiological reactivity: Implications for working memory and aggression*. Georgia State University.
+
+## Invited Presentations
+
+**Insulin Resistance and Brain Responses to Taste**  
+Department of Psychiatry Research Day  
+University of Pittsburgh, June 2016
+
+**Limbic Alterations in Insulin Resistance: Understanding Functional Abnormalities on the Road to Diabetes**  
+Department of Psychiatry  
+University of Pittsburgh, March 2013
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("#TOC a").forEach(function (link) {
+    const year = link.textContent.trim();
+
+    if (year === "2018") {
+      link.textContent = "2002–2018";
+    } else if (["2015", "2013", "2012", "2011", "2002"].includes(year)) {
+      link.closest("li").style.display = "none";
+    }
+  });
+});
+</script>
+```

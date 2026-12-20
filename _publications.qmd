@@ -1,0 +1,287 @@
+## 2026
+
+**[Image-guided radiofrequency ablation for treatment of stage I non-small cell lung cancer in 111 high-risk patients: Analysis of prognostic variables](https://pubmed.ncbi.nlm.nih.gov/40846293/)**  
+Christie I, Luketich JD, Schuchert MJ, Slingerland A, Gooding WE, **Ryan J**, Awais O, Levy R, Sarkaria I, Christie NA, Pennathur A.  
+*J Thorac Cardiovasc Surg*. 2026;171(2):500-509.e1. [DOI](https://doi.org/10.1016/j.jtcvs.2025.08.015)
+
+**[Diagnostic Outcomes of Robotic Bronchoscopy in a Multidisciplinary, Multi-hospital Lung Nodule Program](https://pubmed.ncbi.nlm.nih.gov/42241833/)**  
+Deitz RL, **Ryan JP**, Rubino T, Mazur SN, Kelsom C, Awais O, Baker N, Witek TD, Schuchert MJ, Dhupar R, Kovacs SP, Levy RM.  
+*J Surg Res*. 2026;324:210-220. [DOI](https://doi.org/10.1016/j.jss.2026.04.031)
+
+**[A Phase III Randomized Controlled Trial of Pyloroplasty Versus No Pyloroplasty in Patients Undergoing Minimally Invasive Esophagectomy or Robot-assisted Minimally Invasive Esophagectomy](https://pubmed.ncbi.nlm.nih.gov/41413794/)**  
+Luketich JD, Sarkaria ID, Levy RM, Alicuben ET, Gooding WE, Davis PL, Awais O, Christie NA, Levesque RL, Ward J, **Ryan JP**, Schuchert MJ, Pennathur A.  
+*Ann Surg*. 2026;283(4):569-580. [DOI](https://doi.org/10.1097/SLA.0000000000006997)
+
+## 2025
+
+**[The Relationship Between Ex Vivo Lung Perfusion Strategies and Transplantation Outcomes: Insights From the United Network for Organ Sharing Data](https://pubmed.ncbi.nlm.nih.gov/40101107/)**  
+Alzahrani A, Noda K, Chan EG, **Ryan JP**, Furukawa M, Hage CA, Sanchez PG.  
+*Transplantation*. 2025;109(6):1016-1025. [DOI](https://doi.org/10.1097/TP.0000000000005259)
+
+**[The length of the warm ischemic interval in lung donation after circulatory death does not impact post-transplantation outcomes](https://pubmed.ncbi.nlm.nih.gov/40486109/)**  
+Alzahrani A, Noda K, Chan EG, **Ryan JP**, Furukawa M, Sanchez PG.  
+*JHLT Open*. 2025;8:100244. [DOI](https://doi.org/10.1016/j.jhlto.2025.100244)
+
+**[Lung transplantation after ex vivo lung perfusion in high-risk recipients: A propensity-score matched analysis of a national database](https://pubmed.ncbi.nlm.nih.gov/39489330/)**  
+Chan EG, Deitz RL, Donohue JK, **Ryan JP**, Suzuki Y, Furukawa M, Noda K, Sanchez PG.  
+*J Thorac Cardiovasc Surg*. 2025;170(1):96-106.e4. [DOI](https://doi.org/10.1016/j.jtcvs.2024.10.041)
+
+**[Bloodless lung transplantation: Comparison between 2 central venoarterial extracorporeal membrane oxygenation anticoagulation strategies and their impact on lung transplant outcomes](https://pubmed.ncbi.nlm.nih.gov/39393627/)**  
+Chan EG, Deitz RL, **Ryan JP**, Suzuki Y, Hage CA, Furukawa M, Noda K, Subramaniam K, Sanchez PG.  
+*J Thorac Cardiovasc Surg*. 2025;169(6):1620-1628. [DOI](https://doi.org/10.1016/j.jtcvs.2024.09.055)
+
+**[Adoption of a semi-elective lung transplantation practice by safely extending cold ischemic times](https://pubmed.ncbi.nlm.nih.gov/39393628/)**  
+Deitz RL, Chan EG, **Ryan JP**, Coster JN, Furukawa M, Hage CA, Sanchez PG.  
+*J Thorac Cardiovasc Surg*. 2025;169(3):813-821. [DOI](https://doi.org/10.1016/j.jtcvs.2024.09.038)
+
+**[Outcomes of lung transplantation for scleroderma versus other indications: Insigts from a single center](https://pubmed.ncbi.nlm.nih.gov/40330662/)**  
+Furukawa M, Chan EG, **Ryan JP**, Hage CA, Sanchez PG.  
+*JHLT Open*. 2025;8:100266. [DOI](https://doi.org/10.1016/j.jhlto.2025.100266)
+
+**[Utilization and outcomes of lung transplant from donors with cancer: a UNOS study](https://pubmed.ncbi.nlm.nih.gov/41229862/)**  
+Guo Y, Noda K, Furukawa M, **Ryan JP**, Sanchez PG.  
+*J Thorac Dis*. 2025;17(10):7865-7874. [DOI](https://doi.org/10.21037/jtd-2025-861)
+
+**[Impact on post-transplantation outcomes in pediatric patients undergoing heart-lung transplantation by recipient age at the time of transplantation](https://pubmed.ncbi.nlm.nih.gov/41938260/)**  
+Sainathan S, Mulinari L, **Ryan J**.  
+*Ann Pediatr Cardiol*. 2025;18(3):217-223. [DOI](https://doi.org/10.4103/apc.apc_7_25)
+
+**[Predicting Primary Graft Dysfunction in Systemic Sclerosis Lung Transplantation Using Machine-Learning and CT Features](https://pubmed.ncbi.nlm.nih.gov/40552679/)**  
+Singh J, Meng X, Leader JK, **Ryan J**, Pu L, Deitz R, Chan EG, Shigemura N, Hage CA, Sanchez PG, Pu J.  
+*Clin Transplant*. 2025;39(7):e70217. [DOI](https://doi.org/10.1111/ctr.70217)
+
+**[Extracorporeal Membranous Oxygenation Associated With Tracheal Procedures: An Extracorporeal Life Support Organization (ELSO) Registry Analysis](https://pubmed.ncbi.nlm.nih.gov/39918107/)**  
+Suzuki Y, Christie IG, Chan EG, **Ryan J**, Schuchert MJ, Murray HN, Furukawa M, Sanchez PG.  
+*ASAIO J*. 2025;71(8):675-681. [DOI](https://doi.org/10.1097/MAT.0000000000002389)
+
+**[Lung transplant bridging strategies in patients with idiopathic pulmonary fibrosis: An SRTR database analysis](https://pubmed.ncbi.nlm.nih.gov/40546420/)**  
+Suzuki Y, Deitz RL, **Ryan J**, Chan E, Furukawa M, Hage C, Sanchez PG.  
+*JHLT Open*. 2025;9:100291. [DOI](https://doi.org/10.1016/j.jhlto.2025.100291)
+
+**[Extracorporeal membrane oxygenation after lung transplant: An ELSO registry analysis](https://pubmed.ncbi.nlm.nih.gov/40155315/)**  
+Suzuki Y, Radhakrishnan R, Mao RD, **Ryan J**, Wisniewski A, Carrott P, Chan EG, Lynch W, Loor G, Chatterjee S, Furukawa M, Sanchez PG.  
+*Perfusion*. 2025;40(8):1780-1788. [DOI](https://doi.org/10.1177/02676591251331158)
+
+## 2024
+
+**[Effects of Intraoperative Support Strategies on Endothelial Injury and Clinical Lung Transplant Outcomes](https://pubmed.ncbi.nlm.nih.gov/36716942/)**  
+Coster JN, Noda K, **Ryan JP**, Chan EG, Furukawa M, Luketich JD, Sanchez PG.  
+*Semin Thorac Cardiovasc Surg*. 2024;36(3):358-368. [DOI](https://doi.org/10.1053/j.semtcvs.2022.09.016)
+
+**[Performance status at the time of lung retransplant predicts long-term function](https://pubmed.ncbi.nlm.nih.gov/38591128/)**  
+Deitz RL, Clifford S, **Ryan JP**, Chan EG, Coster JN, Furukawa M, Hage CA, Sanchez PG.  
+*Clin Transplant*. 2024;38(4):e15310. [DOI](https://doi.org/10.1111/ctr.15310)
+
+**[Evolution of extracorporeal membrane oxygenation trigger criteria in COVID-19 acute respiratory distress syndrome](https://pubmed.ncbi.nlm.nih.gov/36481061/)**  
+Deitz RL, Thorngren CK, Seese LM, **Ryan JP**, Ramanan R, Sanchez PG, Murray H.  
+*J Thorac Cardiovasc Surg*. 2024;167(4):1333-1343. [DOI](https://doi.org/10.1016/j.jtcvs.2022.09.066)
+
+**[Lung transplantation in HIV seropositive recipients: An analysis of the UNOS registry](https://pubmed.ncbi.nlm.nih.gov/38289885/)**  
+Donohue JK, Chan EG, Clifford S, **Ryan JP**, Furukawa M, Haidar G, Bertani A, Hage CA, Sanchez PG.  
+*Clin Transplant*. 2024;38(1):e15246. [DOI](https://doi.org/10.1111/ctr.15246)
+
+**[Ex vivo lung perfusion in donation after circulatory death: A post hoc analysis of the Normothermic Ex Vivo Lung Perfusion as an Assessment of Extended/Marginal Donors Lungs trial](https://pubmed.ncbi.nlm.nih.gov/38508486/)**  
+Gouchoe DA, Sanchez PG, D'Cunha J, Bermudez CA, Daneshmand MA, Davis RD, Hartwig MG, Wozniak TC, Kon ZN, Griffith BP, Lynch WR, Machuca TN, Weyant MJ, Jessen ME, Mulligan MS, D'Ovidio F, Camp PC, Cantu E, Whitson BA, NOVEL and NOVEL Extension Trial Investigators (group investigator: **Ryan JP**).  
+*J Thorac Cardiovasc Surg*. 2024;168(3):724-734.e7. [DOI](https://doi.org/10.1016/j.jtcvs.2024.03.011)
+
+**[Utilization of the Liver-First Approach in Combined Lung-Liver Transplant Provides Comparable Outcomes to the Traditional Lung-First Approach: A UNOS Study](https://pubmed.ncbi.nlm.nih.gov/39539116/)**  
+Guo Y, **Ryan J**, Chan E, Furukawa M, Hage CA, Sanchez PG.  
+*Clin Transplant*. 2024;38(11):e70003. [DOI](https://doi.org/10.1111/ctr.70003)
+
+**[Veno-Venous Extracorporeal Membrane Oxygenation Support for Severe Primary Graft Dysfunction Is Associated With Reduced Airway Complications After Lung Transplantation](https://pubmed.ncbi.nlm.nih.gov/39558551/)**  
+Noda K, Jawad-Makki MH, Chan EG, **Ryan J**, Furukawa M, Hage CA, Sanchez PG.  
+*Clin Transplant*. 2024;38(11):e70029. [DOI](https://doi.org/10.1111/ctr.70029)
+
+**[Influence of cardiac diagnosis on outcomes of pediatric heart-lung transplantation](https://pubmed.ncbi.nlm.nih.gov/38634157/)**  
+Sainathan S, **Ryan J**, Mullinari L, Sanchez P.  
+*Clin Transplant*. 2024;38(4):e15318. [DOI](https://doi.org/10.1111/ctr.15318)
+
+**[Lung transplantation in primary pulmonary arterial hypertension and pulmonary venous hypertension](https://pubmed.ncbi.nlm.nih.gov/37788166/)**  
+Sainathan S, **Ryan J**, Mullinari L, Sanchez P.  
+*Clin Transplant*. 2024;38(1):e15158. [DOI](https://doi.org/10.1111/ctr.15158)
+
+**[CT-Based Lung Size Matching in Delayed Chest Closure for Systemic Sclerosis Lung Transplantation](https://pubmed.ncbi.nlm.nih.gov/39601250/)**  
+Singh J, Meng X, Leader JK, **Ryan J**, Chan EG, Shigemura N, Hage CA, Sanchez PG, Pu J.  
+*Clin Transplant*. 2024;38(12):e70041. [DOI](https://doi.org/10.1111/ctr.70041)
+
+## 2023
+
+**[Intraoperative Support for Primary Bilateral Lung Transplantation: A Propensity-Matched Analysis](https://pubmed.ncbi.nlm.nih.gov/35780817/)**  
+Chan EG, Hyzny EJ, Furukawa M, **Ryan JP**, Subramaniam K, Morrell MR, Pilewski J, Luketich JD, Sanchez PG.  
+*Ann Thorac Surg*. 2023;115(3):743-749. [DOI](https://doi.org/10.1016/j.athoracsur.2022.06.014)
+
+**[Postoperative Acute Kidney Injury and Long-Term Outcomes After Lung Transplantation](https://pubmed.ncbi.nlm.nih.gov/37414386/)**  
+Chan EG, Pan G, Clifford S, Hyzny EJ, Furukawa M, Coster JN, **Ryan JP**, Gomez H, Sanchez PG.  
+*Ann Thorac Surg*. 2023;116(5):1056-1062. [DOI](https://doi.org/10.1016/j.athoracsur.2023.06.016)
+
+**[Waitlist Mortality and Extracorporeal Membrane Oxygenation Bridge to Lung Transplant](https://pubmed.ncbi.nlm.nih.gov/37004804/)**  
+Deitz RL, Emerel L, Chan EG, **Ryan JP**, Hyzny E, Furukawa M, Sanchez PG.  
+*Ann Thorac Surg*. 2023;116(1):156-162. [DOI](https://doi.org/10.1016/j.athoracsur.2023.02.062)
+
+**[Impact of gastro-jejunostomy tube in lung transplant patients: a propensity-matched analysis](https://pubmed.ncbi.nlm.nih.gov/37656927/)**  
+Furukawa M, Chan EG, **Ryan JP**, Coster JN, Sanchez PG.  
+*Interdiscip Cardiovasc Thorac Surg*. 2023;37(3):ivad149. [DOI](https://doi.org/10.1093/icvts/ivad149)
+
+**[Lung transplantation from donation after circulatory death, evolution, and current status in the United States](https://pubmed.ncbi.nlm.nih.gov/36542414/)**  
+Furukawa M, Noda K, Chan EG, **Ryan JP**, Coster JN, Sanchez PG.  
+*Clin Transplant*. 2023;37(3):e14884. [DOI](https://doi.org/10.1111/ctr.14884)
+
+**[Risk Factors and Outcomes of Postoperative Hepatic Dysfunction After Lung Transplantation](https://pubmed.ncbi.nlm.nih.gov/37000464/)**  
+Hyzny EJ, Chan EG, Malik SM, Morrell M, Furukawa M, **Ryan JP**, Sanchez PG.  
+*Ann Thorac Surg*. 2023;116(6):1277-1284. [DOI](https://doi.org/10.1016/j.athoracsur.2022.08.047)
+
+**[Lung Transplantation Outcomes in Recipients Aged 70 Years or Older and the Impact of Center Volume](https://pubmed.ncbi.nlm.nih.gov/37629414/)**  
+Iyanna N, Chan EG, **Ryan JP**, Furukawa M, Coster JN, Hage CA, Sanchez PG.  
+*J Clin Med*. 2023;12(16):5372. [DOI](https://doi.org/10.3390/jcm12165372)
+
+**[Development and Validation of a Machine Learning Model to Identify Patients Before Surgery at High Risk for Postoperative Adverse Events](https://pubmed.ncbi.nlm.nih.gov/37418262/)**  
+Mahajan A, Esper S, Oo TH, McKibben J, Garver M, Artman J, Klahre C, **Ryan J**, Sadhasivam S, Holder-Murray J, Marroquin OC.  
+*JAMA Netw Open*. 2023;6(7):e2322285. [DOI](https://doi.org/10.1001/jamanetworkopen.2023.22285)
+
+**[Utilization of machine learning to model the effect of blood product transfusion on short-term lung transplant outcomes](https://pubmed.ncbi.nlm.nih.gov/36912861/)**  
+Melnyk V, Xu W, **Ryan JP**, Karim HT, Chan EG, Mahajan A, Subramaniam K.  
+*Clin Transplant*. 2023;37(6):e14961. [DOI](https://doi.org/10.1111/ctr.14961)
+
+**[Single-center experience of ex vivo lung perfusion and subsequent lung transplantation](https://pubmed.ncbi.nlm.nih.gov/36588340/)**  
+Noda K, Chan EG, Furukawa M, **Ryan JP**, Clifford S, Luketich JD, Sanchez PG, UPMC EVLP Group.  
+*Clin Transplant*. 2023;37(2):e14901. [DOI](https://doi.org/10.1111/ctr.14901)
+
+**[Outcomes of heart-lung transplantation in Eisenmenger syndrome compared to primary pulmonary hypertension](https://pubmed.ncbi.nlm.nih.gov/36659858/)**  
+Sainathan S, **Ryan J**, Said S, Mullinari L, Sanchez P.  
+*Asian Cardiovasc Thorac Ann*. 2023;31(3):180-187. [DOI](https://doi.org/10.1177/02184923231151551)
+
+## 2022
+
+**[Outcomes following lung re-transplantation in patients with cystic fibrosis](https://pubmed.ncbi.nlm.nih.gov/34949557/)**  
+Chan EG, Hyzny EJ, **Ryan JP**, Morrell MR, Pilewski J, Sanchez PG.  
+*J Cyst Fibros*. 2022;21(3):482-488. [DOI](https://doi.org/10.1016/j.jcf.2021.12.002)
+
+**[Transpulmonary gradient as a predictor for outcomes after lung transplantation](https://shc.amegroups.org/article/view/7184/html)**  
+Chan EG, Madde A, Furukawa M, Coster JN, **Ryan J**, Luketich JD, Sanchez PG.  
+*Shanghai Chest*. 2022;6:2. [DOI](https://doi.org/10.21037/shc-21-22)
+
+**[Risk factors of bronchial dehiscence after primary lung transplantation](https://pubmed.ncbi.nlm.nih.gov/35133655/)**  
+Furukawa M, Chan EG, Morrell MR, **Ryan JP**, Rivosecchi RM, Iasella CJ, Lendermon EA, Pilewski JM, Sanchez PG.  
+*J Card Surg*. 2022;37(4):950-957. [DOI](https://doi.org/10.1111/jocs.16291)
+
+**[Induction Strategies in Lung Transplantation: Alemtuzumab vs. Basiliximab a Single-Center Experience](https://pubmed.ncbi.nlm.nih.gov/35720296/)**  
+Furukawa M, Chan EG, **Ryan JP**, Hyzny EJ, Sacha LM, Coster JN, Pilewski JM, Lendermon EA, Kilaru SD, McDyer JF, Sanchez PG.  
+*Front Immunol*. 2022;13:864545. [DOI](https://doi.org/10.3389/fimmu.2022.864545)
+
+**[A Program to Reduce Post-Operative Opioid Prescribing at a Veteran's Affairs Hospital](https://pubmed.ncbi.nlm.nih.gov/36143098/)**  
+Hlavin C, Muluk S, Muluk V, **Ryan J**, Wagner J, Dhupar R.  
+*J Clin Med*. 2022;11(18):5453. [DOI](https://doi.org/10.3390/jcm11185453)
+
+## 2021
+
+**[Trends in Lung Transplantation Practices Across the United States During the COVID-19 Pandemic](https://pubmed.ncbi.nlm.nih.gov/33141810/)**  
+Chan EG, Chan PG, Harano T, **Ryan JP**, Morrell MR, Sanchez PG.  
+*Transplantation*. 2021;105(1):187-192. [DOI](https://doi.org/10.1097/TP.0000000000003522)
+
+**[National Trends in Extended Criteria Donor Utilization and Outcomes for Lung Transplantation](https://pubmed.ncbi.nlm.nih.gov/32663473/)**  
+Christie IG, Chan EG, **Ryan JP**, Harano T, Morrell M, Luketich JD, Sanchez PG.  
+*Ann Thorac Surg*. 2021;111(2):421-426. [DOI](https://doi.org/10.1016/j.athoracsur.2020.05.087)
+
+**[Platelet transfusion is associated with 90-day and 1-year mortality for adult patients requiring veno-arterial extracorporeal membrane oxygenation](https://pubmed.ncbi.nlm.nih.gov/33215723/)**  
+Esper SA, Wallisch WJ 4th, **Ryan J**, Sanchez P, Sciortino C, Murray H, Arlia P, D'Cunha J, Mahajan A, Triulzi D, Subramaniam K.  
+*Vox Sang*. 2021;116(4):440-450. [DOI](https://doi.org/10.1111/vox.13016)
+
+**[Lung transplantation for the treatment of irreversible acute respiratory distress syndrome](https://pubmed.ncbi.nlm.nih.gov/33280169/)**  
+Harano T, **Ryan JP**, Chan EG, Noda K, Morrell MR, Luketich JD, Sanchez PG.  
+*Clin Transplant*. 2021;35(2):e14182. [DOI](https://doi.org/10.1111/ctr.14182)
+
+**[Extracorporeal Membrane Oxygenation for Primary Graft Dysfunction After Lung Transplantation](https://pubmed.ncbi.nlm.nih.gov/33470638/)**  
+Harano T, **Ryan JP**, Morrell MR, Luketich JD, Sanchez PG.  
+*ASAIO J*. 2021;67(9):1071-1078. [DOI](https://doi.org/10.1097/MAT.0000000000001350)
+
+**[Prognostic Difference of Pleural versus Distant Metastasis after Surgery for Lung Cancer](https://pubmed.ncbi.nlm.nih.gov/34768370/)**  
+Joubert KD, Okusanya OT, Mazur S, **Ryan JP**, Ekeke CN, Schuchert MJ, Soloff AC, Dhupar R.  
+*J Clin Med*. 2021;10(21):4846. [DOI](https://doi.org/10.3390/jcm10214846)
+
+**[Experimental respiratory exposure to putative Gulf War toxins promotes persistent alveolar macrophage recruitment and pulmonary inflammation](https://pubmed.ncbi.nlm.nih.gov/34293400/)**  
+Powers AA, Jones KE, Eisenberg SH, Rigatti LH, **Ryan JP**, Luketich JD, Lotze MT, LaRue AC, Dhupar R, Soloff AC.  
+*Life Sci*. 2021;282:119839. [DOI](https://doi.org/10.1016/j.lfs.2021.119839)
+
+**[Comparison of Anticoagulation Strategies in Patients Requiring Venovenous Extracorporeal Membrane Oxygenation: Heparin Versus Bivalirudin](https://pubmed.ncbi.nlm.nih.gov/33711003/)**  
+Rivosecchi RM, Arakelians AR, **Ryan J**, Murray H, Ramanan R, Gomez H, Phillips D, Sciortino C, Arlia P, Freeman D, Sappington PL, Sanchez PG.  
+*Crit Care Med*. 2021;49(7):1129-1136. [DOI](https://doi.org/10.1097/CCM.0000000000004944)
+
+**[Outcome of Bridge to Lung Transplantation With Extracorporeal Membrane Oxygenation in Pediatric Patients 12 Years and Older](https://pubmed.ncbi.nlm.nih.gov/33217402/)**  
+Sainathan S, **Ryan J**, Sharma M, Harano T, Morell V, Sanchez P.  
+*Ann Thorac Surg*. 2021;112(4):1083-1088. [DOI](https://doi.org/10.1016/j.athoracsur.2020.08.083)
+
+## 2020
+
+**[Routine deep vein thrombosis screening after lung transplantation: Incidence and risk factors](https://pubmed.ncbi.nlm.nih.gov/31839224/)**  
+Jorge A, Sanchez PG, Hayanga JWA, Pilewski JM, Morrell M, Tuft M, **Ryan J**, D'Cunha J.  
+*J Thorac Cardiovasc Surg*. 2020;159(3):1142-1150. [DOI](https://doi.org/10.1016/j.jtcvs.2019.08.030)
+
+**[Triptolide-induced apoptosis in non-small cell lung cancer via a novel miR204-5p/Caveolin-1/Akt-mediated pathway](https://pubmed.ncbi.nlm.nih.gov/32733649/)**  
+Philips BJ, Kumar A, Burki S, **Ryan JP**, Noda K, D'Cunha J.  
+*Oncotarget*. 2020;11(28):2793-2806. [DOI](https://doi.org/10.18632/oncotarget.27672)
+
+## 2018
+
+**[Basal ganglia cerebral blood flow associates with psychomotor speed in adults with type 1 diabetes](https://pubmed.ncbi.nlm.nih.gov/29164504/)**  
+**Ryan JP**, Aizenstein HJ, Orchard TJ, Nunley KA, Karim H, Rosano C.  
+*Brain Imaging Behav*. 2018;12(5):1271-1278. [DOI](https://doi.org/10.1007/s11682-017-9783-y)
+
+**[Insulin sensitivity predicts brain network connectivity following a meal](https://pubmed.ncbi.nlm.nih.gov/29339315/)**  
+**Ryan JP**, Karim HT, Aizenstein HJ, Helbling NL, Toledo FGS.  
+*Neuroimage*. 2018;171:268-276. [DOI](https://doi.org/10.1016/j.neuroimage.2018.01.024)
+
+## 2015
+
+**[Brainstem morphological changes in Alzheimer's disease](https://pubmed.ncbi.nlm.nih.gov/25830491/)**  
+Lee JH, **Ryan J**, Andreescu C, Aizenstein H, Lim HK.  
+*Neuroreport*. 2015;26(7):411-415. [DOI](https://doi.org/10.1097/WNR.0000000000000362)
+
+**[White matter hyperintensities in middle-aged adults with childhood-onset type 1 diabetes](https://pubmed.ncbi.nlm.nih.gov/25904692/)**  
+Nunley KA, Ryan CM, Orchard TJ, Aizenstein HJ, Jennings JR, **Ryan J**, Zgibor JC, Boudreau RM, Costacou T, Maynard JD, Miller RG, Rosano C.  
+*Neurology*. 2015;84(20):2062-2069. [DOI](https://doi.org/10.1212/WNL.0000000000001582)
+
+**[Age of Childhood Onset in Type 1 Diabetes and Functional Brain Connectivity in Midlife](https://pubmed.ncbi.nlm.nih.gov/26163816/)**  
+**Ryan JP**, Aizenstein HJ, Orchard TJ, Ryan CM, Saxton JA, Fine DF, Nunley KA, Rosano C.  
+*Psychosom Med*. 2015;77(6):622-630. [DOI](https://doi.org/10.1097/PSY.0000000000000206)
+
+## 2013
+
+**[Cerebral blood flow links insulin resistance and baroreflex sensitivity](https://pubmed.ncbi.nlm.nih.gov/24358272/)**  
+**Ryan JP**, Sheu LK, Verstynen TD, Onyewuenyi IC, Gianaros PJ.  
+*PLoS One*. 2013;8(12):e83288. [DOI](https://doi.org/10.1371/journal.pone.0083288)
+
+**[Probing Prejudice with Startle Eyeblink Modification: A Marker of Attention, Emotion, or Both?](https://pubmed.ncbi.nlm.nih.gov/26023325/)**  
+Vanman EJ, **Ryan JP**, Pedersen WC, Ito TA.  
+*Int J Psychol Res (Medellin)*. 2013;6:30-41. [DOI](https://doi.org/10.21500/20112084.717)
+
+## 2012
+
+**[A neural circuitry linking insulin resistance to depressed mood](https://pubmed.ncbi.nlm.nih.gov/22434915/)**  
+**Ryan JP**, Sheu LK, Critchley HD, Gianaros PJ.  
+*Psychosom Med*. 2012;74(5):476-482. [DOI](https://doi.org/10.1097/PSY.0b013e31824d0865)
+
+## 2011
+
+**[Glucose administration enhances fMRI brain activation and connectivity related to episodic memory encoding for neutral and emotional stimuli](https://pubmed.ncbi.nlm.nih.gov/21335014/)**  
+Parent MB, Krebs-Kraft DL, **Ryan JP**, Wilson JS, Harenski C, Hamann S.  
+*Neuropsychologia*. 2011;49(5):1052-1066. [DOI](https://doi.org/10.1016/j.neuropsychologia.2011.02.013)
+
+**[Resting state functional connectivity within the cingulate cortex jointly predicts agreeableness and stressor-evoked cardiovascular reactivity](https://pubmed.ncbi.nlm.nih.gov/21130172/)**  
+**Ryan JP**, Sheu LK, Gianaros PJ.  
+*Neuroimage*. 2011;55(1):363-370. [DOI](https://doi.org/10.1016/j.neuroimage.2010.11.064)
+
+## 2002
+
+**[Frontal brain activity predicts individual performance in an associative memory exclusion test](https://pubmed.ncbi.nlm.nih.gov/12379606/)**  
+Van Petten C, Luka BJ, Rubin SR, **Ryan JP**.  
+*Cereb Cortex*. 2002;12(11):1180-1192. [DOI](https://doi.org/10.1093/cercor/12.11.1180)
+
+## Conference abstracts
+
+**[Basiliximab versus Alemtuzumab: The Association Between Induction Agent and Airway Complications Following Lung Transplantation](https://atcmeetingabstracts.com/abstract/basiliximab-versus-alemtuzumab-the-association-between-induction-agent-and-airway-complications-following-lung-transplantation/)**  
+Furukawa M, Chan EG, Harano T, **Ryan J**, Rivosecchi R, Morrell MR, Sanchez PG.  
+*Am J Transplant*. 2021;21(Suppl 3). Abstract 434.
+
+**[Liver Dysfunction Following Lung Transplantation](https://atcmeetingabstracts.com/abstract/liver-dysfunction-following-lung-transplantation/)**  
+Hyzny EJ, Chan EG, **Ryan JP**, Harano T, Morrell MR, Sanchez PG.  
+*Am J Transplant*. 2021;21(Suppl 3). Abstract 196.

@@ -5,19 +5,22 @@ project:
 website:
   title: "John P. Ryan, Ph.D."
   navbar:
-    left:
+    background: light
+    right:
       - href: index.qmd
         text: Home
-      - href: about.qmd
-        text: About
       - href: publications.qmd
         text: Publications
+      - href: cv.qmd
+        text: CV
 
 format:
   html:
-    theme: slate
+    theme: cosmo
     css: styles.css
-    toc: true
-    page-layout: full
+    toc: false
+    page-layout: article
+    fontsize: 1.1rem
+    linestretch: 1.6
 
-editor: visual
+editor: source
