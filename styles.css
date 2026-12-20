@@ -1,1 +1,230 @@
-/* css styles */
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;600;700&family=Source+Serif+4:wght@400;500;600;700&display=swap');
+
+/* Color palette */
+
+:root {
+  --background: #fcfcfa;
+  --heading: #20364b;
+  --text: #343a40;
+  --accent: #28658a;
+  --border: #e3e6e8;
+}
+
+/* Body */
+
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+/* Headings */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Source Serif 4', Georgia, serif;
+  color: var(--heading);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1.25rem;
+}
+
+h2 {
+  font-size: 1.85rem;
+  margin-top: 2rem;
+  border-bottom: none;
+}
+
+h3 {
+  font-size: 1.4rem;
+}
+
+/* Navigation */
+
+.navbar {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid var(--border);
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+.navbar-brand {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--heading) !important;
+}
+
+.navbar-nav .nav-link {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--text) !important;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--accent) !important;
+}
+
+/* Links */
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--heading);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Paragraph spacing */
+
+p {
+  margin-bottom: 1.2rem;
+}
+
+/* Main content */
+
+main.content {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+}
+
+/* Horizontal rules */
+
+hr {
+  border-color: var(--border);
+  opacity: 1;
+}
+
+/* Homepage layout */
+
+div.quarto-about-trestles {
+  max-width: 1100px;
+  margin-inline: auto;
+  align-items: flex-start;
+}
+
+/* Profile column */
+
+div.quarto-about-trestles .about-entity {
+  flex: 0 0 32%;
+  padding-right: 2rem;
+}
+
+/* Profile name */
+
+div.quarto-about-trestles .about-entity h1 {
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 1rem;
+}
+
+/* Biography column */
+
+div.quarto-about-trestles .about-contents {
+  flex: 1;
+  border-left: none;
+  padding-left: 1.5rem;
+}
+
+/* Align biography with photograph */
+
+div.quarto-about-trestles main.content {
+  padding-top: 0;
+  margin-top: 0;
+}
+
+/* Biography typography */
+
+div.quarto-about-trestles .about-contents p {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin-bottom: 1.25rem;
+}
+
+/* Mobile layout */
+
+@media (max-width: 991px) {
+  div.quarto-about-trestles {
+    align-items: center;
+    flex-direction: column;
+  }
+
+  div.quarto-about-trestles .about-entity {
+    padding-right: 0;
+  }
+
+  div.quarto-about-trestles .about-contents {
+    padding-left: 0;
+    margin-top: 1.5rem;
+  }
+}
+
+/* Profile name and credentials */
+
+div.quarto-about-trestles .about-entity h1.title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  white-space: nowrap;
+  margin-top: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Professional affiliation */
+
+div.quarto-about-trestles .about-entity .subtitle {
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #555e66;
+  margin-bottom: 0.75rem;
+  white-space: nowrap;
+  text-align: center;
+}
+
+/* Allow wrapping on smaller screens */
+
+@media (max-width: 991px) {
+  div.quarto-about-trestles .about-entity .subtitle {
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
+
+/* Contact icons */
+
+div.quarto-about-trestles .about-entity .about-links {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+div.quarto-about-trestles .about-entity .about-link {
+  border: none;
+  padding: 0.2rem;
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+
+div.quarto-about-trestles .about-entity .about-link:hover {
+  color: var(--heading);
+  text-decoration: none;
+}
+
+/* Prevent overflow on narrow mobile screens */
+
+@media (max-width: 400px) {
+  div.quarto-about-trestles .about-entity h1.title {
+    font-size: 1.2rem;
+    white-space: normal;
+  }
+}
