@@ -167,6 +167,50 @@ Peer reviewer for scientific and medical journals in clinical research, behavior
 - Society for Psychophysiological Research
 - Society for Neuroscience
 
+## Editorial and Peer Review Service
+
+### Editorial Board Appointments
+
+**2018–2020** | *Psychosomatic Medicine*
+
+**2017–2019** | *The Journal of Clinical Endocrinology & Metabolism*
+
+### Guest Editorships
+
+**2015** | *Psychosomatic Medicine*  
+Special Issue: *Diabetes, Obesity, and the Brain*
+
+### Ad Hoc Manuscript Reviewer
+
+:::: {.columns}
+
+::: {.column width="50%"}
+- American Journal of Psychiatry
+- Biological Psychiatry
+- Biological Psychology
+- Brain, Behavior, and Immunity
+- British Journal of Health Psychology
+- Clinical Transplantation
+- Current Alzheimer Research
+- Emotion
+- European Psychiatry
+- Japanese Psychological Research
+:::
+
+::: {.column width="50%"}
+- The Journal of Clinical Endocrinology & Metabolism
+- Journal of Transplantation
+- The Lancet Diabetes & Endocrinology
+- Neurobiology of Aging
+- NeuroImage
+- Neuroscience Letters
+- Pediatric Diabetes
+- Psychoneuroendocrinology
+- Psychosomatic Medicine
+:::
+
+::::
+
 ## Professional Development and Continuing Education
 
 **American Statistical Association**  
